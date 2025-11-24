@@ -1,0 +1,29 @@
+FUNCTION DotProduct(a, b : ARRAY_OF INTEGER[];) : STRING
+VAR
+    Sum : INTEGER = 0;
+
+BEGIN
+    FOR i FROM 0 TO a.length STEP 1  DO
+        Sum := Sum + a[i]*b[i]
+    END_FOR
+    IF (Sum = 0) THEN
+        RETURN ("Orthogaux")
+    ELSE
+        RETURN("Non Ortogaux")
+    END_IF
+END
+
+
+
+
+ALGORITHM Principale
+VAR
+    V1 : ARRAY_OF INTEGER[]:= [5, 0];
+    V2 : ARRAY_OF INTEGER[]:= [0, 5];
+BEGIN
+    IF (v1.length <> v2.length OR v1.length < 2 OR v1.length > 3) THEN
+        write("Error")
+    ELSE
+        write(DotProduct(V1,V2))
+    END_IF
+END

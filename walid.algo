@@ -1,0 +1,22 @@
+
+ALGORITHM Reading-Sentence
+VAR
+    Word: CHAR;
+    cc: INTEGER := 0;
+    cw: INTEGER := 1;
+    cv: INTEGER := 0;
+BEGIN
+    Read("Give me a word");
+    write(Word);
+    cc = cc +1
+    IF (Word=' ') THEN
+        cw = cw + 1
+    END_IF
+    IF (Word = 'a' OR Word = 'o' OR Word = 'u' OR Word = 'e' OR Word = 'i' OR Word = 'A' OR Word = 'I' OR Word = 'O' OR Word = 'U' OR Word = 'E') THEN
+        cv = cv + 1
+    END_IF
+   Write("The number of characters is" : cc );
+   Write("The number of words is" : cw );
+   Write("The number of vowels is" : cv );
+
+END
